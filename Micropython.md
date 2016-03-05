@@ -38,3 +38,9 @@ make deploy
 
 ## Usage
 https://learn.adafruit.com/building-and-running-micropython-on-the-esp8266/micropython-usage
+
+http://micropython.org/resources/docs/en/latest/esp8266/library/esp.html
+
+```python
+esp.wifi_mode(esp.AP_MODE)
+```
